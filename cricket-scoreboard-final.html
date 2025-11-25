@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Cricket Scoreboard</title>
+    <link rel="stylesheet" href="scoreboard.css">
+</head>
+<body>
+    <div class="scoreboard-container">
+        <div class="main-scoreboard">
+            <div class="header-bar">
+                <div class="tournament-info">ICC T20 WORLD CUP 2024 - FINAL</div>
+                <div class="live-badge">LIVE</div>
+            </div>
+
+            <div class="match-header">
+                <div class="teams-vs">INDIA vs AUSTRALIA</div>
+                <div class="match-details">Melbourne Cricket Ground • 1st Innings</div>
+            </div>
+
+            <div class="score-section">
+                <div class="team-scores">
+                    <div class="team-info">
+                        <div class="team-name">INDIA</div>
+                        <div class="team-score" id="team-score">0/0</div>
+                        <div class="team-overs" id="team-overs">(0.0 overs)</div>
+                    </div>
+                    <div class="vs-divider">vs</div>
+                    <div class="team-info">
+                        <div class="team-name">AUSTRALIA</div>
+                        <div class="team-score">Yet to bat</div>
+                        <div class="team-overs"></div>
+                    </div>
+                </div>
+
+                <div class="batting-details">
+                    <div class="batsman-card">
+                        <div class="card-title">Batsman</div>
+                        <div class="player-name" id="batsman-name">V Kohli</div>
+                        <div class="player-stats" id="batsman-stats">0* (0b, 0x4, 0x6)</div>
+                    </div>
+                    <div class="bowler-card">
+                        <div class="card-title">Bowler</div>
+                        <div class="player-name" id="bowler-name">P Cummins</div>
+                        <div class="bowling-stats">
+                            <div class="bowling-stat">
+                                <div class="stat-label">O</div>
+                                <div class="stat-value" id="bowler-overs">0.0</div>
+                            </div>
+                            <div class="bowling-stat">
+                                <div class="stat-label">M</div>
+                                <div class="stat-value" id="bowler-maidens">0</div>
+                            </div>
+                            <div class="bowling-stat">
+                                <div class="stat-label">R</div>
+                                <div class="stat-value" id="bowler-runs">0</div>
+                            </div>
+                            <div class="bowling-stat">
+                                <div class="stat-label">W</div>
+                                <div class="stat-value" id="bowler-wickets">0</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="partnership-card">
+                        <div class="card-title">Partnership</div>
+                        <div class="player-name" id="partnership-runs">0</div>
+                        <div class="player-stats" id="partnership-balls">(0 balls)</div>
+                    </div>
+                </div>
+
+                <div class="over-tracker">
+                    <div class="over-header">
+                        <div class="over-title">This Over</div>
+                        <div class="over-runs" id="over-runs">0 runs</div>
+                    </div>
+                    <div class="balls-container" id="balls-container">
+                        <!-- Balls will be added here -->
+                    </div>
+                </div>
+
+                <div class="extras-info">
+                    <div class="extra-stat">
+                        <div class="extra-label">Extras</div>
+                        <div class="extra-value" id="extras">0</div>
+                    </div>
+                    <div class="extra-stat">
+                        <div class="extra-label">Run Rate</div>
+                        <div class="extra-value" id="run-rate">0.00</div>
+                    </div>
+                    <div class="extra-stat">
+                        <div class="extra-label">Projected</div>
+                        <div class="extra-value" id="projected">0</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="controls-panel">
+                <div class="controls-grid">
+                    <button class="control-btn btn-runs" onclick="addRuns(0)">0</button>
+                    <button class="control-btn btn-runs" onclick="addRuns(1)">1</button>
+                    <button class="control-btn btn-runs" onclick="addRuns(2)">2</button>
+                    <button class="control-btn btn-runs" onclick="addRuns(3)">3</button>
+                    <button class="control-btn btn-boundary" onclick="addRuns(4)">4</button>
+                    <button class="control-btn btn-six" onclick="addRuns(6)">6</button>
+                    <button class="control-btn btn-wicket" onclick="addWicket()">OUT</button>
+                    <button class="control-btn btn-extra" onclick="addWide()">WD</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="scoreboard.js"></script>
+</body>
+</html>
